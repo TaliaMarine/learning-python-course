@@ -1,0 +1,2 @@
+Programma's moeten geschreven zijn om door mensen gelezen te worden,
+en slechts terloops om door een machine uitgevoerd te worden.
