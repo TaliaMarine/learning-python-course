@@ -1,0 +1,15 @@
+[project]
+name = "learning-python-course"
+version = "0.1.0"
+description = "Een Nederlandstalige Python-cursus voor volwassen beginners."
+readme = "README.md"
+requires-python = ">=3.14"
+license = { text = "MIT" }
+authors = [{ name = "Talia Marine" }]
+
+# De cursus zelf gebruikt enkel de standaardbibliotheek.
+# Extra pakketten worden pas in specifieke lessen geïntroduceerd.
+dependencies = []
+
+[tool.uv]
+package = false
